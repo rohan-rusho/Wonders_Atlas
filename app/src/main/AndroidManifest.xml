@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.epicvista.wonders">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.WondersAtlas">
+
+        <!-- Main Activity -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".MainActivity"
+            android:exported="true" />
+        <!-- Ancient Wonders -->
+        <activity android:name=".AncientWondersActivity" />
+
+
+        <!-- Modern Wonders -->
+        <activity android:name=".ModernWondersActivity" />
+
+        <!-- Natural Wonders -->
+        <activity android:name=".NaturalWondersActivity" />
+
+        <!-- Hidden Gems -->
+        <activity android:name=".HiddenGemsActivity" />
+
+        <!-- My Wonders -->
+        <activity android:name=".MyWondersActivity" />
+
+        <!-- Quiz -->
+        <activity android:name=".QuizActivity" />
+
+        <!-- Knowledge Check -->
+        <activity android:name=".KnowledgeCheckActivity" />
+
+    </application>
+
+</manifest>
